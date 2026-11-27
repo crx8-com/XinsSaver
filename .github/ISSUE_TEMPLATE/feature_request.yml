@@ -1,0 +1,11 @@
+name: Feature Request
+description: 提出新功能建议或体验改进
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: feature
+    attributes:
+      label: 建议内容 / Feature Details
+      placeholder: 描述你希望新增或优化的功能
+    validations:
+      required: true

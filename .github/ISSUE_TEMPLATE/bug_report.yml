@@ -1,0 +1,27 @@
+name: Bug Report
+description: 反馈下载失败、按钮未显示或平台改版问题
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 涉及平台 / Platform
+      options:
+        - X (Twitter)
+        - Instagram (Post / Reels)
+        - Instagram (Stories / Highlights)
+        - Threads
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 问题帖子链接 / Post URL (Optional)
+      placeholder: https://...
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述 / Description
+      placeholder: 请描述遇到的现象（如按钮未显示、点击下载报错等）
+    validations:
+      required: true
