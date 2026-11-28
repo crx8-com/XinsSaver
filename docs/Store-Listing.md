@@ -21,7 +21,7 @@
 
 ### 1. App Name (Chrome Web Store ≤ 45 chars)
 ```text
-Best X/IG/Threads Video Downloader-XinsSaver
+X/IG/Threads Best Video Downloader-XinsSaver
 ```
 * 字符数：`44 / 45`（兼顾 `Best`、`Video Downloader` 与后置品牌词 `XinsSaver`；若 Edge 审核提示避免最高级营销词，Edge 端可改为 `X/IG/Threads Video Downloader - XinsSaver`）
 
@@ -46,7 +46,7 @@ privacy downloader
 ```markdown
 Save HD videos, GIFs, original photos, carousels, Reels, Stories, and Highlights from X, Instagram, and Threads in one click—directly inside the page, with zero ads, no account required, no tracking, and open-source transparency.
 
-Most media downloaders force you to copy post links, jump to ad-heavy external websites, or sign in to third-party accounts. XinsSaver integrates a clean, native-feeling download button directly into post toolbars and fullscreen players, letting you archive high-resolution media effortlessly while browsing.
+Most media downloaders force you to copy post links, jump to ad-heavy external websites, or sign in to third-party accounts. As a former big-tech designer, I was tired of how clunky and visually messy existing download tools felt—so I crafted XinsSaver to be a genuinely refined, native-feeling extension that blends seamlessly into post toolbars and fullscreen players, letting you archive high-resolution media effortlessly while browsing.
 
 ✨ Core Features
 • 🎬 X (Twitter) Support: Save highest-bitrate MP4 videos, animated GIFs, quoted post media, and full-resolution original photos directly from your timeline or fullscreen video view.
@@ -103,7 +103,7 @@ Threads视频图片下载
 ```markdown
 一键保存 X、Instagram 与 Threads 的高清视频、GIF、无损原图、多图轮播、Reels、Stories 快拍与精选 Highlights。纯本地运行，无广告、无需注册账号、零追踪、开源透明，告别复制链接与广告满屏的第三方下载网站。
 
-XinsSaver 将极简的原生下载按钮直接融入帖子操作栏与全屏播放器，浏览到喜欢的内容时点一下即可保存最高画质，并自动按平台分类归档。
+我以前是一名大厂设计师，一直觉得市面上的下载工具要么广告满屏、要么交互难用且界面粗糙，因此想自己做一款真正精美、克制又顺手的产品。XinsSaver 将极简的原生下载按钮直接融入帖子操作栏与全屏播放器，浏览到喜欢的内容时点一下即可保存最高画质，并自动按平台分类归档。
 
 ✨ 核心功能
 • 🎬 X（原 Twitter）全媒体保存：一键下载最高码率 MP4 视频、GIF 动图、引用推文媒体及原始无损大图，同步支持全屏视频播放页快捷保存。
